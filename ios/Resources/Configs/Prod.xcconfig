@@ -1,0 +1,4 @@
+#include "Base.xcconfig"
+
+// Production settings
+BASE_URL = https://example.com
